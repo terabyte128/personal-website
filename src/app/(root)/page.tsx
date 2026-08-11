@@ -12,14 +12,6 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <div>
-      <div className="mb-4">
-        <SuccessMessage title="Here from The Event?">
-          <a href="/songbook.pdf" target="_blank">
-            Click here
-          </a>{" "}
-          to access the songbook!
-        </SuccessMessage>
-      </div>
       <div>
         <Image
           priority
