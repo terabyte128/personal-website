@@ -2,7 +2,6 @@
 import "./resume.css";
 
 import { IconDownload } from "@tabler/icons-react";
-import posthog from "posthog-js";
 
 export default function Resume() {
   return (
@@ -14,10 +13,6 @@ export default function Resume() {
             target="_blank"
             rel="noreferrer"
             className="cursor-pointer rounded-2xl bg-violet-500 p-2 text-white shadow-md active:bg-violet-700"
-            onClick={() => {
-              posthog.capture("resume_downloaded");
-              posthog.logger.info("Resume PDF opened");
-            }}
           >
             <div className="flex">
               <IconDownload className="mr-1" />

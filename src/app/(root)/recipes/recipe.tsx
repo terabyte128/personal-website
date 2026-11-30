@@ -1,8 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import posthog from "posthog-js";
-import React, { ReactNode, useRef, useState } from "react";
+import React, { ReactNode, useState } from "react";
 
 import CollapsingSection from "@/helpers/CollapsingSection";
 import { WarningMessage } from "@/helpers/Message";
@@ -34,7 +33,6 @@ export const Recipe = (props: RecipeProps) => {
 
 export const BreadRecipe = () => {
   const [totalWeight, setTotalWeight] = useState(1800);
-  const hasAdjustedWeight = useRef(false);
 
   const measurements = {
     starterWater: totalWeight * 0.07,
@@ -74,19 +72,7 @@ export const BreadRecipe = () => {
                 const numVal = Number.parseInt(e.target.value);
 
                 if (!Number.isNaN(numVal)) {
-                  hasAdjustedWeight.current = true;
-                  setTotalWeight(numVal);
-                }
-              }}
-              onBlur={() => {
-                if (hasAdjustedWeight.current) {
-                  posthog.capture("recipe_weight_adjusted", {
-                    total_weight_grams: totalWeight,
-                  });
-                  posthog.logger.info("Recipe dough weight adjusted", {
-                    total_weight_grams: totalWeight,
-                  });
-                  hasAdjustedWeight.current = false;
+                  setTotalWeight(Number.parseInt(e.target.value));
                 }
               }}
             />

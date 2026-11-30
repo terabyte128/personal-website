@@ -1,5 +1,4 @@
 "use client";
-import posthog from "posthog-js";
 import { ReactNode, useState } from "react";
 
 interface CollapsingSectionProps {
@@ -13,19 +12,10 @@ export default function CollapsingSection(props: CollapsingSectionProps) {
     props.initiallyCollapsed ?? true,
   );
 
-  const handleToggle = () => {
-    if (isCollapsed) {
-      posthog.capture("content_section_expanded");
-      posthog.logger.info("Content section expanded");
-    }
-
-    setIsCollapsed((collapsed) => !collapsed);
-  };
-
   return (
     <div className="my-4 border-b-2 border-b-indigo-300 pb-2">
       <div>
-        <h2 className="clickable" onClick={handleToggle}>
+        <h2 className="clickable" onClick={() => setIsCollapsed((c) => !c)}>
           {props.title}
           {isCollapsed ? (
             <i className="arrow up" />
