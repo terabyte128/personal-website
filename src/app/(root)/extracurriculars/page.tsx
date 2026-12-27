@@ -17,28 +17,6 @@ export default function Extracurriculars() {
     <div>
       <TitleWithIcon title="Extracurriculars" icon={IconBlocks} />
       <p>What I like to do in my spare time.</p>
-      <CollapsingSection title="Capitol Hill Tool Library">
-        <p>
-          Shortly after moving to Capitol Hill, I started volunteering at the{" "}
-          <ExternalLink href="https://sustainablecapitolhill.org/tool-library/">
-            Capitol Hill Tool Library
-          </ExternalLink>
-          . We are a non-profit organization providing all sorts of useful items
-          — from drills to lawnmowers to coolers! By providing shared resources
-          for the community, we reduce the need for individual consumption and
-          ensure greater access for those who either can&apos;t afford to buy
-          their own tools, or don&apos;t have the space to store seldom-used
-          items.
-        </p>
-        <p>
-          We also offer a variety of free{" "}
-          <ExternalLink href="https://sustainablecapitolhill.org/events/">
-            classes
-          </ExternalLink>{" "}
-          taught by community members. I&apos;ve personally given workshops on
-          3D printing and modeling in Fusion.
-        </p>
-      </CollapsingSection>
       <CollapsingSection title="Seattle Renters' Commission">
         <p>
           I serve on this{" "}
@@ -291,11 +269,11 @@ export default function Extracurriculars() {
             </ul>
           </div>
           <Image
-            className="mx-auto mt-4 w-full max-w-md rounded-md md:float-right"
+            className="mx-auto mt-4 mb-8 w-full max-w-md rounded-md md:float-right"
             height={4032}
             width={3024}
             src="/fun.jpeg"
-            alt="grimacing in the rain while backpacking"
+            alt="smiling in the rain wearing a bright yellow rainsuit"
           />
         </div>
       </CollapsingSection>

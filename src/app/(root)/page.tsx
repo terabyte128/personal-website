@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { ExternalLink } from "@/helpers/ExternalLink";
-import { SuccessMessage } from "@/helpers/Message";
 
 export const metadata: Metadata = {
   title: "Sam Wolfson",
@@ -18,8 +17,8 @@ export default function Home() {
           width={400}
           height={536}
           className="float-right mb-4 ml-4 w-48 rounded-md sm:w-60 md:w-72"
-          src="/sam.jpg"
-          alt="Sam photo"
+          src="/sam.jpeg"
+          alt="Sam smiling on a boat"
         />
         <div>
           <h1>Hello!</h1>

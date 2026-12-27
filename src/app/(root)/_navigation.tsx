@@ -68,7 +68,7 @@ export function Navigation() {
             <div className="hidden justify-between text-xl md:flex">
               {links.map(({ title, path }) => (
                 <Link
-                  className={`not-last:px-4 ${cleanedPath === path ? "font-bold" : ""}`}
+                  className={`px-3 py-0.5 ${cleanedPath === path ? "m-[-2px] rounded-2xl border-2" : ""}`}
                   key={path}
                   href={path}
                 >
